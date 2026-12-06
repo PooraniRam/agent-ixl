@@ -1,0 +1,2 @@
+uv pip install browser-use playwright langchain-openai openai-whisper sounddevice scipy
+playwright install chromium
